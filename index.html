@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESUME BUILDER</title>
+    <link rel="stylesheet" href="generator.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <div class="container">
+
+        <!-- FORM -->
+        <div class="form">
+            <h2>Enter Details</h2>
+        
+            <input id="name" placeholder="Full Name">
+            <input id="role" placeholder="Job Role">
+            <input id="photo" placeholder="Profile Image URL">
+        
+            <input id="location" placeholder="Location">
+            <input id="phone" placeholder="Phone">
+            <input id="email" placeholder="Email">
+        
+            <textarea id="summary" placeholder="Professional Summary"></textarea>
+        
+            <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+        
+            <textarea id="experience" placeholder="Experience format:
+        Job Title | Company | Dates | Description1, Description2"></textarea>
+        
+            <button onclick="generateResume()">Generate Resume</button>
+        </div>
+        
+        <!-- RESUME -->
+        <div class="resume">
+        
+            <!-- LEFT -->
+            <div class="left">
+                <div class="profile">
+                    <img id="rPhoto" src="ripu.jfif">
+                </div>
+        
+                <h3>Contact</h3>
+                <p id="rLocation"></p>
+                <p id="rPhone"></p>
+                <p id="rEmail"></p>
+        
+                <h3>Skills</h3>
+                <div id="rSkills"></div>
+            </div>
+        
+            <!-- RIGHT -->
+            <div class="right">
+                <div class="name" id="rName">Your Name</div>
+                <div class="role" id="rRole">Your Role</div>
+        
+                <div class="section">
+                    <h3>Summary</h3>
+                    <p id="rSummary"></p>
+                </div>
+        
+                <div class="section">
+                    <h3>Experience</h3>
+                    <div id="rExperience"></div>
+                </div>
+            </div>
+        
+        </div>
+        
+        </div>
+        <script src="generator.js"></script>
+</body>
+</html>
